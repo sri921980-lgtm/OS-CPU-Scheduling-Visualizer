@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPU Scheduling Visualizer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🖥 CPU Scheduling Visualizer</h1>
+        <p>Operating Systems Project - FCFS Scheduling Algorithm</p>
+    </header>
+
+    <div class="card">
+
+        <div class="input-section">
+
+            <label>Number of Processes</label>
+            <input type="number" id="numProcesses" min="1" max="20">
+
+            <button onclick="generateInputs()">
+                Generate Processes
+            </button>
+
+        </div>
+
+        <div id="processInputs"></div>
+
+        <button class="calculate-btn" onclick="calculateFCFS()">
+            Calculate FCFS
+        </button>
+
+    </div>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
